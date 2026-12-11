@@ -434,3 +434,27 @@ footer p {
         padding: 22px 16px;
     }
 }
+
+/* CONTACT SECTION */
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-links a {
+    text-decoration: none;
+    color: #071426;
+    background: #38bdf8;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    background: #7dd3fc;
+    transform: translateY(-4px);
+}
