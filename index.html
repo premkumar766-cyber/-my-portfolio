@@ -4,75 +4,154 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prem Kumar | Portfolio</title>
+    <meta name="description" content="Prem Kumar's personal developer portfolio">
+    <title>Prem Kumar | Developer Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header class="hero">
+    <!-- Navigation -->
+    <header class="hero" id="home">
+
         <nav class="navbar">
-            <h2>Prem Kumar</h2>
-            <span>My Portfolio</span>
+            <h2>PREM<span class="brand">.</span></h2>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+            </div>
         </nav>
 
+        <!-- Hero Section -->
         <div class="hero-content">
+
             <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
             <h1>Hello, I'm <span>Prem Kumar</span></h1>
-            <p>Computer Science Engineering Student</p>
+
+            <h3 class="hero-role">
+                Computer Science Engineering Student
+            </h3>
+
+            <p class="hero-description">
+                Interested in Cybersecurity, Web Development
+                and Software Engineering. Passionate about
+                learning technology and building useful projects.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="primary-btn">
+                    Explore My Work →
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    About Me
+                </a>
+            </div>
+
         </div>
+
+        <div class="hero-bottom">
+            <span>JAVA</span>
+            <span>WEB DEVELOPMENT</span>
+            <span>CYBERSECURITY</span>
+        </div>
+
     </header>
+
 
     <main class="container">
 
-        <!-- Section 1: About Me -->
+        <!-- About Section -->
         <section class="section" id="about">
+
+            <p class="section-label">GET TO KNOW ME</p>
+
             <h2>About Me</h2>
+
             <p>
                 Hi, I'm Prem Kumar, a Computer Science
-                Engineering student. I'm interested in
+                Engineering student with an interest in
                 Cybersecurity, Web Development and
                 Software Engineering.
-                
-                I enjoy learning new technologies,
-                improving my technical skills and
-                creating useful projects.
             </p>
 
-            <h3>My Skills</h3>
+            <p>
+                I enjoy exploring new technologies,
+                developing my technical knowledge and
+                creating practical projects. My goal is
+                to continuously learn and grow as a
+                technology professional.
+            </p>
+
+            <h3>Technical Skills</h3>
+
             <div class="skills">
                 <span>Java</span>
-                <span>HTML</span>
-                <span>CSS</span>
+                <span>HTML5</span>
+                <span>CSS3</span>
                 <span>Cybersecurity</span>
+                <span>GitHub</span>
             </div>
+
         </section>
 
-        <!-- Section 2: My Projects -->
+
+        <!-- Projects Section -->
         <section class="section" id="projects">
-            <h2>My Project</h2>
+
+            <p class="section-label">WHAT I'VE BEEN WORKING ON</p>
+
+            <h2>Featured Project</h2>
 
             <div class="project-card">
-                <h3>Cold-Storage Dynamic Energy & Door-Open Optimizer</h3>
+
+                <div class="project-number">01 / MINI PROJECT</div>
+
+                <h3>
+                    Cold-Storage Dynamic Energy
+                    & Door-Open Optimizer
+                </h3>
 
                 <p>
-                    This project aims to reduce energy
-                    consumption in cold storage facilities
-                    by monitoring door activity and
+                    A smart energy management project designed
+                    to reduce energy consumption in cold storage
+                    facilities by monitoring door activity and
                     optimizing cooling operations.
-                    It also includes an automatic door
-                    closing concept to improve efficiency.
                 </p>
 
-                <p class="project-tech">
-                    Project Area: Smart Energy Management
+                <p>
+                    The project also includes an automatic
+                    door-closing concept to improve efficiency
+                    and reduce unnecessary energy loss.
                 </p>
+
+                <div class="project-tech">
+                    <span>Smart Energy</span>
+                    <span>Automation</span>
+                    <span>Energy Optimization</span>
+                </div>
+
             </div>
+
         </section>
 
     </main>
 
+
+    <!-- Footer -->
     <footer>
-        <p>© 2026 Prem Kumar | Personal Portfolio</p>
+        <h3>Prem Kumar<span class="brand">.</span></h3>
+
+        <p>
+            Computer Science Engineering Student
+        </p>
+
+        <p class="copyright">
+            © 2026 Prem Kumar | Personal Portfolio
+        </p>
     </footer>
 
 </body>
